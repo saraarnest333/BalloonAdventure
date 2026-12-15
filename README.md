@@ -180,10 +180,10 @@ BalloonAdventure/
 
 | Name | GitHub | Contribution |
 |---|---|---|
-| Sara Arnest Ebrahim | [@saraarnest333](https://github.com/saraarnest333) | _what she implemented_ |
-| Marolika Medhat | _@username_ | _what she implemented_ |
-| Joyce Boles | _@username_ | _what she implemented_ |
-| Elaria Essac | _@username_ | _what she implemented_ |
+| Sara Arnest Ebrahim | [@saraarnest333](https://github.com/saraarnest333) | 
+| Marolika Medhat | _@username_ | 
+| Joyce Boles | _@username_ | 
+| Elaria Essac | _@username_ |
 
 **Supervisor:** Dr Rehab Emad El-Din · **Teaching Assistant:** Dr Marco Edwer
 
