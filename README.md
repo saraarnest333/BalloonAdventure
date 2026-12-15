@@ -181,7 +181,7 @@ BalloonAdventure/
 |---|---|
 | Sara Arnest Ebrahim |saraarnest333| 
 | Marolika Medhat |Marolika-Medhat-Mahfouz| 
-| Joyce Boles | _@username_ | 
+| Joyce Boles | joyceboles_ | 
 | Elaria Essac | _@username_ |
 
 **Supervisor:** Dr Rehab Emad El-Din · **Teaching Assistant:** Dr Marco Edwer
