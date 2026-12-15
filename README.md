@@ -178,8 +178,8 @@ BalloonAdventure/
 
 ## 👥 Team
 
-| Name | GitHub | Contribution |
-|---|---|---|
+| Name | GitHub |
+|---|---|
 | Sara Arnest Ebrahim | [@saraarnest333](https://github.com/saraarnest333) | 
 | Marolika Medhat | _@username_ | 
 | Joyce Boles | _@username_ | 
