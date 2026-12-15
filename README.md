@@ -40,7 +40,6 @@ The user flies one balloon, changes the wind, switches between day and night, mi
 
 ## 🖼 Screenshots
 
-> Replace these with real screenshots. Create a `screenshots/` folder in the repository, upload the images, and keep the file names below.
 
 | Day | Night (`N`) |
 |:---:|:---:|
